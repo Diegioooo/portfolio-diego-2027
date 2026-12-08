@@ -22,6 +22,13 @@ test('renders complete media, safe text, red phrase, next links and replacement 
   d.projects.forEach((p,i)=>{const page=outputs.get(`work/${p.slug}/index.html`);assert.equal((page.match(/<figure\b/g)||[]).length,p.media.length);assert.equal((page.match(/data-next-project-link="true"/g)||[]).length,2);assert.equal((page.match(new RegExp(`href="/work/${d.projects[(i+1)%d.projects.length].slug}"`,'g'))||[]).length,2);assert(page.includes('href="/projects/uploads/new-cv.pdf"'));});
   assert(outputs.get('work/iriscube-reply/index.html').includes('<span style="color:#ff2500">The work is covered by confidentiality agreements</span>'));
   assert(outputs.get('about/index.html').includes('href="/projects/uploads/new-cv.pdf"'));
+  for (const [rel, page] of outputs) {
+    const url = 'https://diegioooo.it/' + rel.replace(/index\.html$/, '');
+    assert(page.includes(`<link rel="canonical" href="${url}">`));
+    assert(page.includes(`<meta property="og:url" content="${url}">`));
+    assert(!page.includes('content="/images/diego-cogliati-social.jpg"'));
+    assert.equal((page.match(/rel="canonical"/g) || []).length, 1);
+  }
 });
 test('persists add, edit, reorder, delete and CV; refuses stale saves and retains history',async()=>{
   const root=await fixture();try{const current=await readLocal(root);const d=structuredClone(current.data);const newProject={...structuredClone(d.projects[0]),id:'test-project',slug:'test-project',name:'Test project'};d.projects.unshift(newProject);d.projects[1].name='Edited name';d.projects.pop();d.cv.url='/projects/uploads/test-cv.pdf';const saved=await saveLocal(d,current.revision,root);assert.equal((await readLocal(root)).data.projects[0].name,'Test project');assert.equal(saved.data.cv.url,d.cv.url);await assert.rejects(saveLocal(d,current.revision,root),e=>e.status===409);await writeSite(saved.data,root);await stat(path.join(root,'site/work/test-project/index.html'));const after=await readLocal(root);after.data.projects.shift();await saveLocal(after.data,after.revision,root);await writeSite(after.data,root);await assert.rejects(stat(path.join(root,'site/work/test-project/index.html')));await stat(path.join(root,'.private/history'));}finally{await rm(root,{recursive:true,force:true});}

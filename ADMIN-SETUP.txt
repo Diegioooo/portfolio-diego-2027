@@ -1,5 +1,15 @@
 AMMINISTRAZIONE DEL PORTFOLIO
 
+Sito principale: https://diegioooo.it
+Pannello online: https://diegioooo.it/admin/
+www.diegioooo.it reindirizza al dominio principale.
+Accesso con la password concordata. “Pubblica modifiche” salva su GitHub e
+avvia la nuova pubblicazione. Attendere il completamento prima di verificare.
+Dominio e DNS su OVHcloud, pubblicazione su Vercel nell’account personale.
+Limite login attivo su Vercel: 10 richieste al minuto per indirizzo IP.
+Il token GitHub dedicato scade l’8 dicembre 2027: rinnovarlo e aggiornare
+GITHUB_TOKEN in Vercel prima della scadenza per continuare a pubblicare.
+
 Apri http://localhost:8765/admin/ dopo aver avviato “Avvia sito.command”.
 L’accesso locale è configurato in .env.local, escluso da Git e dai file pubblici.
 Il pannello gestisce progetti, ordine, testi, copertina, galleria e CV in PDF.
