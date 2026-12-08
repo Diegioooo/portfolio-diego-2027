@@ -1,0 +1,7 @@
+node_modules/
+.env*
+!.env.example
+.private/
+.vercel/
+badge-src/node_modules/
+.DS_Store

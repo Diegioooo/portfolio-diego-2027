@@ -1,0 +1,26 @@
+{
+  "name": "Diego Cogliati - Portfolio",
+  "short_name": "Diego Cogliati",
+  "description": "Diego Cogliati — Product Designer. Portfolio.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#080808",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icons/icon.svg?v=20261204-7",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "categories": [
+    "business",
+    "design",
+    "productivity",
+    "portfolio"
+  ],
+  "lang": "en",
+  "dir": "ltr"
+}

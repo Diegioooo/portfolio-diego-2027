@@ -1,0 +1,70 @@
+AMMINISTRAZIONE DEL PORTFOLIO
+
+Apri http://localhost:8765/admin/ dopo aver avviato “Avvia sito.command”.
+L’accesso locale è configurato in .env.local, escluso da Git e dai file pubblici.
+Il pannello gestisce progetti, ordine, testi, copertina, galleria e CV in PDF.
+Le frecce riordinano progetti e media. “Salva modifiche” applica tutti i cambiamenti.
+I caricamenti non sostituiscono il sito finché non vengono salvati.
+
+FUNZIONAMENTO SENZA DATABASE
+
+content/projects.json conserva i contenuti. La compilazione genera pagine HTML
+statiche nella cartella site. I visitatori non usano le funzioni amministrative
+né Supabase: il sito resta disponibile anche se l’amministrazione è inattiva.
+Le modifiche online vengono salvate in un commit GitHub, poi Vercel ricompila
+il sito. La precedente pubblicazione resta online durante la compilazione.
+Il pannello segnala l’avvio della pubblicazione; controllarne l’esito su Vercel.
+Nessun database è necessario. I caricamenti online usano Vercel Blob pubblico.
+I media già presenti rimangono nel repository; i nuovi file sono su Blob.
+
+PUBBLICAZIONE NELL’ACCOUNT PERSONALE
+
+Repository: https://github.com/Diegioooo/portfolio-diego-2027
+Progetto: https://vercel.com/diegioooos-projects/portfolio-diego-2027
+
+Pubblicare il contenuto di questa cartella come radice del repository.
+Non includere il backup esterno, .env.local, .private o node_modules.
+Collegare il repository al progetto Vercel personale, ramo main.
+Framework: Other. Build command: npm run build. Output directory: site.
+Node.js: 22 o successiva. Le impostazioni sono anche in vercel.json.
+
+Variabili private da configurare su Vercel:
+ADMIN_PASSWORD_HASH: hash scrypt della password scelta.
+ADMIN_SESSION_SECRET: valore casuale privato di almeno 32 caratteri.
+GITHUB_REPOSITORY: Diegioooo/portfolio-diego-2027
+GITHUB_BRANCH: main
+GITHUB_TOKEN: token personale limitato a questo repository, Contents read/write.
+GITHUB_CONTENT_PREFIX: vuoto se questa cartella è la radice del repository.
+GITHUB_COMMIT_NAME e GITHUB_COMMIT_EMAIL: identità dell’account personale
+collegato al progetto Vercel, per consentire i deploy dall’account corretto.
+BLOB_READ_WRITE_TOKEN: creato collegando uno store Vercel Blob pubblico.
+
+La creazione del token e il collegamento Blob richiedono l’autorizzazione
+dell’account personale. Non inserire mai token o password nei file pubblici.
+Il primo commit del repository deve contenere il sito prima di usare l’editor.
+Usare HTTPS online. Proteggere l’endpoint /api/admin con una regola di rate
+limiting Vercel per l’azione login; il limite in memoria è per singola istanza.
+Le anteprime Vercel che leggono il ramo main amministrano gli stessi contenuti:
+abilitare le credenziali di pubblicazione solo nell’ambiente Production.
+
+MANUTENZIONE
+
+npm ci         installa le dipendenze
+npm run build  genera il sito statico e il pannello
+npm test       collauda accesso, salvataggi, file, ordine e CV su copie temporanee
+npm run dev    avvia il server locale
+npm run password  genera hash e segreto per una nuova password senza mostrarla
+
+Cambiare hash o segreto revoca le sessioni già aperte. Le sessioni durano 8 ore.
+In locale i contenuti precedenti sono conservati in .private/history.
+Online la cronologia è quella di GitHub: ripristinare il file di contenuti
+da un commit precedente permette di ripubblicare la versione corrispondente.
+La rimozione di un progetto lo toglie dal sito; i file dei media restano
+conservati per consentire un eventuale ripristino. Blob inutilizzati si
+possono rimuovere dallo store dopo aver verificato che non siano più usati.
+La dimensione massima di ogni caricamento è 250 MB; usare video MP4 H.264
+ottimizzati per il web. Non vengono ricodificati automaticamente dal pannello.
+
+Dopo l’introduzione del pannello, modificare progetti e CV dal pannello o da
+content/projects.json. Le pagine generate vengono riscritte ad ogni build.
+Per modifiche di struttura usare i modelli in content/templates e i renderer.

@@ -1,0 +1,118 @@
+/* Shared portfolio overrides. The original mobile project list is preserved. */
+html { color-scheme: dark; background: #080808; }
+body.theme-dark { --theme-secondary:#080808; --theme-primary:#fff; --portfolio-accent:#ff2500; }
+[data-grid-canvas], [data-cursor] { display:none !important; }
+#portfolio-dots { position:fixed; inset:0; width:100%; height:100%; pointer-events:none; z-index:0; }
+[data-layout-controls] { z-index:2; }
+[data-project-details] { position:fixed; left:50%; bottom:var(--gutter); transform:translateX(-50%); border-radius:9999px; pointer-events:none; visibility:hidden; max-width:calc(100vw - 2 * var(--gutter)); transition:visibility .16s; }
+[data-project-details][data-project-active] { visibility:visible; }
+[data-nav-socials] a { white-space:nowrap; }
+[data-nav-socials] a:hover, [data-nav-socials] a:focus-visible, [data-layout-controls] button:hover { color:var(--portfolio-accent); }
+a:focus-visible, button:focus-visible { outline:2px solid #ff2500; outline-offset:4px; }
+@media (max-width:768px) {
+ [data-project-details], [data-layout-controls] { display:none !important; }
+ [data-nav-socials] { gap:6px; }
+ [data-nav-socials] a { padding-inline:12px; }
+}
+
+/* Keep the hover label above the project canvas and independent of page reveals. */
+[data-project-details] { z-index:20; background:#fff; color:#080808; border:0; min-height:36px; min-width:0; width:max-content; padding:8px 20px; box-shadow:none; }
+[data-project-details][data-project-active] { opacity:1 !important; visibility:visible !important; }
+#portfolio-shockwave { position:fixed; inset:0; width:100%; height:100%; z-index:1002; pointer-events:none; }
+
+/* Portfolio navigation and text selection. */
+[data-nav-links] [data-nav-link] { background:#fff; color:#080808; border:0; border-radius:9999px; min-height:36px; padding:8px 20px; }
+[data-nav-links] [data-nav-link] > span { display:none !important; }
+[data-nav-socials] a { min-width:max-content; }
+[data-nav-socials] p { white-space:nowrap; }
+::selection { background:#ff2500 !important; color:#fff !important; }
+::-moz-selection { background:#ff2500; color:#fff; }
+
+/* The badge owns the left column; About's existing content keeps its text animations. */
+[data-about-layout] { display:block; padding-left:54vw; padding-right:4vw; }
+[data-about-copy] { width:100%; min-width:0; }
+[data-about-copy] h1 { max-width:100%; }
+[data-about-badge] { position:fixed; left:0; top:0; width:49vw; height:100svh; z-index:3; overflow:hidden; isolation:isolate; }
+.about-badge-canvas { position:absolute; inset:0; width:100%; height:100%; touch-action:none; outline:none; opacity:0; transition:opacity .45s ease; }
+[data-badge-ready="true"] .about-badge-canvas { opacity:1; }
+.about-badge-canvas.is-hovering { cursor:grab; }
+.about-badge-canvas.is-dragging { cursor:grabbing; }
+.about-badge-canvas:focus-visible { outline:1px dashed #ff2500; outline-offset:-18px; border-radius:24px; }
+.about-badge-hint { position:absolute; bottom:max(70px,8vh); left:0; width:100%; display:flex; align-items:center; justify-content:center; gap:9px; font-family:"Geist Mono",monospace; font-size:10px; letter-spacing:.06em; color:#848484; pointer-events:none; transition:opacity .2s ease; }
+.about-badge-hint span { width:5px; height:5px; background:#ff2500; border-radius:50%; }
+[data-about-badge].is-dragging .about-badge-hint { opacity:0; }
+/* Only show the current artwork if WebGL cannot start; no placeholder during loading. */
+.about-badge-fallback { display:none; position:absolute; width:210px; aspect-ratio:512 / 772; left:50%; top:53%; transform:translate(-50%,-50%) rotate(-7deg); }
+.about-badge-fallback img { width:100%; height:100%; border-radius:12px; }
+[data-badge-unavailable="true"] .about-badge-fallback { display:block; }
+[data-about-badge]:not([data-badge-ready="true"]) .about-badge-hint { opacity:0; }
+@media (min-width:769px) and (max-width:1024px) {
+ [data-about-layout] { padding-left:51vw; padding-right:var(--gutter); }
+ [data-about-badge] { width:48vw; }
+}
+@media (max-width:768px) {
+ [data-about-badge] { position:relative; width:100%; height:min(128vw,580px); margin-top:48px; }
+ [data-about-layout] { padding-left:var(--gutter); padding-right:var(--gutter); padding-top:16px; }
+ .about-badge-hint { bottom:16px; }
+ .about-badge-fallback { top:53%; width:180px; height:256px; }
+}
+@media (prefers-reduced-motion:reduce) { .about-badge-canvas { transition:none; } }
+[data-about-copy] > [data-about-subcolumn="left"] { grid-column:1 / span 7; }
+[data-about-copy] > [data-about-subcolumn="right"] { grid-column:10 / -1; }
+@media (min-width:481px) and (max-width:1024px) {
+ [data-about-copy] > [data-about-subcolumn="left"] { grid-column:1 / 2; }
+ [data-about-copy] > [data-about-subcolumn="right"] { grid-column:2 / -1; }
+}
+@media (max-width:480px) {
+ [data-about-copy] > [data-about-subcolumn] { grid-column:1 / -1; }
+}
+[data-badge-unavailable="true"] .about-badge-hint { display:none; }
+/* The transparent 3D canvas spans the viewport, while its resting position stays left. */
+@media (min-width:1025px) { [data-about-layout] { padding-left:51vw; } }
+[data-about-badge] { z-index:6; overflow:visible; pointer-events:none; }
+.about-badge-canvas { position:fixed; width:100vw; height:100svh; pointer-events:none; }
+
+/* Compact skills list with square pixel bullets. */
+[data-about-skills] ul { row-gap:8px; }
+[data-about-skills] li { position:relative; padding-left:14px; }
+[data-skill-bullet] { position:absolute; left:0; top:.45em; width:4px; height:4px; background:#fff; opacity:0; pointer-events:none; }
+[data-skills-animating] [data-skill-bullet] { animation:skill-pixel-in .15s both; animation-delay:calc(var(--skill-index) * .133333s); }
+@keyframes skill-pixel-in { from { opacity:0; } to { opacity:1; } }
+
+@media (min-width:769px) { [data-about-layout] { padding-top:clamp(72px,14vh,108px); } }
+
+/* Project information follows the same right-hand column in both media views. */
+[data-project-title] { font-family:Arial,sans-serif; font-size:clamp(44px,6.6vw,120px); line-height:1.04; letter-spacing:-.035em; font-weight:400; text-transform:none; margin:0 0 32px; opacity:0; visibility:hidden; }
+[data-project-meta-row] { display:grid; grid-template-columns:minmax(0,1.8fr) minmax(70px,1fr); gap:24px; align-items:start; }
+[data-next-project-link] { border-radius:9999px; overflow:hidden; transition:color .25s ease; }
+[data-next-project-link]:hover, [data-next-project-link]:focus-visible { color:#fff; }
+[data-next-project-link]:hover > div, [data-next-project-link]:focus-visible > div { color:#fff; }
+[data-next-project-link] > span { display:block; background:#ff2500; border-radius:inherit; }
+[data-next-project-link]:focus-visible > span { transform:scaleX(1); }
+[data-project-detail] a { color:#ff2500; }
+[data-project-sticker]:not([hidden]) { position:absolute; right:24px; bottom:60px; width:clamp(60px,8vw,140px); aspect-ratio:1; pointer-events:none; }
+[data-project-sticker] img { width:100%; height:100%; object-fit:contain; }
+@media (min-width:769px) {
+ [data-case-section] { display:block; }
+ [data-case-detail-col] { margin-left:56%; height:calc(100svh - 96px); display:flex; flex-direction:column; justify-content:flex-end; min-height:0; }
+ [data-project-title] { flex:1; display:block; padding-top:12px; min-height:100px; }
+ [data-project-detail] { flex:none; padding:16px; }
+ [data-project-detail] [data-scrollable] { max-height:43vh; padding-bottom:24px; }
+ [data-project-detail] [data-scrollable-child] { row-gap:24px; }
+ [data-detail-fade] { display:none; }
+ [data-project-next] { flex:none; }
+}
+@media (max-width:768px) {
+ [data-project-title] { margin:20px 0 32px; font-size:clamp(44px,12vw,80px); }
+ [data-project-meta-row] { gap:16px; }
+}
+
+[data-project-detail] [data-scrollable-child] > div:first-child { row-gap:max(8px,.8rem); }
+
+/* Keep the mobile next-project pill compact, with both labels inside its curve. */
+@media (max-width:768px) {
+ [data-project-next-mobile] { height:auto; }
+ [data-project-next-mobile] [data-next-project-link] { min-height:56px; height:auto; flex-direction:row; align-items:center; justify-content:space-between; gap:16px; padding:16px 22px; }
+ [data-project-next-mobile] [data-next-project-link] > div { flex-shrink:0; white-space:nowrap; }
+ [data-project-next-mobile] [data-next-project-link] > p { min-width:0; text-align:right; overflow-wrap:anywhere; }
+}

@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "projects": [
+    {
+      "id": "quip",
+      "slug": "quip",
+      "name": "Quip!",
+      "details": "Quip! turns live events into shared play through interactive quizzes, minigames and 3D visuals. Born as a personal idea and later used with Iriscube Reply clients, it connects an event control dashboard, a shared screen and participants’ smartphones in real time. I designed the entire experience and built the platform using AI-assisted development.",
+      "role": "Product Design, UX/UI Design, AI-assisted Full-Stack Development, 3D Visuals",
+      "year": "2026",
+      "industry": "Interactive Entertainment | Live Events",
+      "cover": "/projects/quip/cover.webp",
+      "media": [
+        {
+          "type": "video",
+          "url": "/projects/quip/01-login.mp4",
+          "width": 1920,
+          "height": 1050,
+          "alt": "Quip!"
+        },
+        {
+          "type": "video",
+          "url": "/projects/quip/02-attesa.mp4",
+          "width": 1920,
+          "height": 1036,
+          "alt": "Quip!"
+        },
+        {
+          "type": "video",
+          "url": "/projects/quip/03-crea.mp4",
+          "width": 1920,
+          "height": 1050,
+          "alt": "Quip!"
+        },
+        {
+          "type": "video",
+          "url": "/projects/quip/04-mobile.mp4",
+          "width": 1770,
+          "height": 1080,
+          "alt": "Quip!"
+        },
+        {
+          "type": "video",
+          "url": "/projects/quip/05-corona.mp4",
+          "width": 1920,
+          "height": 1036,
+          "alt": "Quip!"
+        },
+        {
+          "type": "video",
+          "url": "/projects/quip/06-presentazione.mp4",
+          "width": 1920,
+          "height": 1036,
+          "alt": "Quip!"
+        }
+      ],
+      "link": "https://quip-quiz.vercel.app/",
+      "linkLabel": "Quip!",
+      "highlight": ""
+    },
+    {
+      "id": "fxd",
+      "slug": "fxd",
+      "name": ".fxd",
+      "details": ".fxd is a playful showcase of the FXD business unit at Iriscube Reply, designed to bring the team’s creative spirit to life. GSAP animations, a minigame and a switchable corporate view, featuring Iriscube Reply’s brand colours, invite visitors to explore its personality. I designed the experience in Figma and implemented the website through AI-assisted development with Claude Code. The project is currently a work in progress.",
+      "role": "Product Design, UX/UI Design, AI-assisted Front-End Development",
+      "year": "2026 — Work in progress",
+      "homeYear": "2026",
+      "industry": "Digital Consulting | Design & Technology",
+      "cover": "/projects/fxd/cover.webp",
+      "media": [
+        {
+          "type": "video",
+          "url": "/projects/fxd/01.mp4",
+          "width": 1920,
+          "height": 1046,
+          "alt": ".fxd"
+        },
+        {
+          "type": "video",
+          "url": "/projects/fxd/02.mp4",
+          "width": 1920,
+          "height": 1012,
+          "alt": ".fxd"
+        },
+        {
+          "type": "video",
+          "url": "/projects/fxd/03.mp4",
+          "width": 1920,
+          "height": 1012,
+          "alt": ".fxd"
+        },
+        {
+          "type": "image",
+          "url": "/projects/fxd/04.webp",
+          "width": 2400,
+          "height": 1316,
+          "alt": ".fxd"
+        },
+        {
+          "type": "image",
+          "url": "/projects/fxd/05.webp",
+          "width": 2400,
+          "height": 1316,
+          "alt": ".fxd"
+        }
+      ],
+      "link": "https://fxd-iriscube-reply.vercel.app/",
+      "linkLabel": ".fxd (WIP)",
+      "highlight": ""
+    },
+    {
+      "id": "klimb",
+      "slug": "klimb",
+      "name": "Klimb",
+      "details": "Klimb is a personal app concept that brings progress tracking, gym activities and community together for indoor climbers. Designed for both bouldering and lead climbing, it helps users explore routes on an interactive gym map, log attempts and completions, and track their progress over time. Challenges, leaderboards and shared climbing videos encourage friendly competition and connection. I designed the experience to connect individual goals with the social side of climbing, keeping gym updates and route information close at hand.",
+      "role": "Product Design, UX/UI Design",
+      "year": "2026",
+      "industry": "Sports & Fitness | Indoor Climbing",
+      "cover": "/projects/klimb/cover.webp",
+      "media": [
+        {
+          "type": "video",
+          "url": "/projects/klimb/01.mp4",
+          "width": 1918,
+          "height": 1080,
+          "alt": "Klimb"
+        },
+        {
+          "type": "video",
+          "url": "/projects/klimb/02.mp4",
+          "width": 1918,
+          "height": 1080,
+          "alt": "Klimb"
+        },
+        {
+          "type": "video",
+          "url": "/projects/klimb/03.mp4",
+          "width": 1916,
+          "height": 1080,
+          "alt": "Klimb"
+        },
+        {
+          "type": "image",
+          "url": "/projects/klimb/04.webp",
+          "width": 2319,
+          "height": 1305,
+          "alt": "Klimb"
+        },
+        {
+          "type": "image",
+          "url": "/projects/klimb/05.webp",
+          "width": 2319,
+          "height": 1305,
+          "alt": "Klimb"
+        },
+        {
+          "type": "image",
+          "url": "/projects/klimb/06.webp",
+          "width": 2319,
+          "height": 1305,
+          "alt": "Klimb"
+        }
+      ],
+      "link": "",
+      "linkLabel": "",
+      "highlight": ""
+    },
+    {
+      "id": "iriscube-reply",
+      "slug": "iriscube-reply",
+      "name": "Iriscube Reply",
+      "details": "At Iriscube Reply, I design digital experiences for banking and insurance, translating complex business requirements into user flows, interfaces and high-fidelity prototypes across mobile and desktop. My work spans large-scale design systems, visual communication and AI-assisted prototyping, exploring new ways to analyse journeys and evaluate interactions. Clients I have worked with include CCB Gruppo Cassa Centrale, BPER Banca, Cornèr Bank, Generali and Crédit Agricole. The work is covered by confidentiality agreements, so I cannot publicly share project deliverables or interfaces.",
+      "role": "UX/UI Design, Design Systems, AI-assisted Prototyping, Visual Communication",
+      "year": "2024 to present",
+      "industry": "Banking | Insurance",
+      "cover": "/projects/iriscube-reply/cover-v2.webp",
+      "media": [
+        {
+          "type": "image",
+          "url": "/projects/iriscube-reply/01.webp",
+          "width": 2319,
+          "height": 1413,
+          "alt": "Iriscube Reply"
+        },
+        {
+          "type": "image",
+          "url": "/projects/iriscube-reply/02.webp",
+          "width": 2319,
+          "height": 1413,
+          "alt": "Iriscube Reply"
+        },
+        {
+          "type": "image",
+          "url": "/projects/iriscube-reply/03.webp",
+          "width": 2319,
+          "height": 1413,
+          "alt": "Iriscube Reply"
+        },
+        {
+          "type": "image",
+          "url": "/projects/iriscube-reply/04.webp",
+          "width": 2319,
+          "height": 1413,
+          "alt": "Iriscube Reply"
+        },
+        {
+          "type": "image",
+          "url": "/projects/iriscube-reply/05.webp",
+          "width": 2319,
+          "height": 1413,
+          "alt": "Iriscube Reply"
+        }
+      ],
+      "link": "https://www.reply.com/iriscube-reply/it",
+      "linkLabel": "Iriscube Reply",
+      "highlight": "The work is covered by confidentiality agreements"
+    },
+    {
+      "id": "fuoricampo",
+      "slug": "fuoricampo",
+      "name": "Fuoricampo",
+      "details": "Fuoricampo turns office foosball into a shared competition. Created as a playful side project for the FXD business unit, it attracted players across Iriscube Reply and led to a tailored version for a cultural association. Players can create an account, join a league, track match history and find opponents through personalised matchmaking, with rankings based on points and ELO ratings. I shaped the product from concept to deployment, designing the experience and building the platform through AI-assisted development.",
+      "role": "Product Design, UX/UI Design, AI-assisted Full-Stack Development",
+      "year": "2026",
+      "industry": "Sports & Recreation | Community",
+      "cover": "/projects/fuoricampo/cover.webp",
+      "media": [
+        {
+          "type": "video",
+          "url": "/projects/fuoricampo/01.mp4",
+          "width": 1920,
+          "height": 1062,
+          "alt": "Fuoricampo"
+        },
+        {
+          "type": "video",
+          "url": "/projects/fuoricampo/02.mp4",
+          "width": 1770,
+          "height": 1080,
+          "alt": "Fuoricampo"
+        },
+        {
+          "type": "video",
+          "url": "/projects/fuoricampo/03.mp4",
+          "width": 1920,
+          "height": 1062,
+          "alt": "Fuoricampo"
+        },
+        {
+          "type": "video",
+          "url": "/projects/fuoricampo/04.mp4",
+          "width": 1920,
+          "height": 1062,
+          "alt": "Fuoricampo"
+        },
+        {
+          "type": "video",
+          "url": "/projects/fuoricampo/05.mp4",
+          "width": 1920,
+          "height": 1062,
+          "alt": "Fuoricampo"
+        },
+        {
+          "type": "video",
+          "url": "/projects/fuoricampo/06.mp4",
+          "width": 1920,
+          "height": 1062,
+          "alt": "Fuoricampo"
+        }
+      ],
+      "link": "https://fxd-biliardino.vercel.app/",
+      "linkLabel": "Fuoricampo",
+      "highlight": ""
+    },
+    {
+      "id": "gallerist",
+      "slug": "gallerist",
+      "name": "Gallerist",
+      "details": "Gallerist is a social platform concept dedicated to collecting, bringing together visual discovery, digital catalogues and communities built around shared interests. Designed for people who collect for passion, emotional meaning or monetary value, it gives enthusiasts a space to showcase their collections and connect. Working with the client, I translated the initial vision into mockups and interface designs for early presentations, and created pitch decks to communicate the concept and its potential.",
+      "role": "Product Design, UX/UI Design, Pitch Deck Design",
+      "year": "2025",
+      "industry": "Collectibles | Social & Community",
+      "cover": "/projects/gallerist/cover.webp",
+      "media": [
+        {
+          "type": "image",
+          "url": "/projects/gallerist/01.webp",
+          "width": 2319,
+          "height": 1305,
+          "alt": "Gallerist"
+        },
+        {
+          "type": "image",
+          "url": "/projects/gallerist/02.webp",
+          "width": 2319,
+          "height": 1305,
+          "alt": "Gallerist"
+        },
+        {
+          "type": "image",
+          "url": "/projects/gallerist/03.webp",
+          "width": 2319,
+          "height": 1305,
+          "alt": "Gallerist"
+        },
+        {
+          "type": "image",
+          "url": "/projects/gallerist/04.webp",
+          "width": 2319,
+          "height": 1305,
+          "alt": "Gallerist"
+        }
+      ],
+      "link": "",
+      "linkLabel": "",
+      "highlight": ""
+    },
+    {
+      "id": "snkwallet",
+      "slug": "snkwallet",
+      "name": "SNKWallet",
+      "details": "SNKWallet is a personal app concept combining sneaker collection management, social connections and a marketplace. Born from my passion for sneakers in 2022, it gives enthusiasts a simple way to catalogue and share their collections, connect with fellow collectors and buy or sell pairs. Inspired by my interest in Web3, the concept also explores recording transactions on the blockchain. I shaped the product around the experience I wanted as a collector, bringing these features together in one app.",
+      "role": "Product Design, UX/UI Design",
+      "year": "2022",
+      "industry": "Sneakers & Streetwear | Social Commerce",
+      "cover": "/projects/snkwallet/cover.webp",
+      "media": [
+        {
+          "type": "video",
+          "url": "/projects/snkwallet/01.mp4",
+          "width": 1918,
+          "height": 1080,
+          "alt": "SNKWallet"
+        },
+        {
+          "type": "image",
+          "url": "/projects/snkwallet/02.webp",
+          "width": 2319,
+          "height": 1305,
+          "alt": "SNKWallet"
+        },
+        {
+          "type": "video",
+          "url": "/projects/snkwallet/03.mp4",
+          "width": 1918,
+          "height": 1080,
+          "alt": "SNKWallet"
+        }
+      ],
+      "link": "",
+      "linkLabel": "",
+      "highlight": ""
+    },
+    {
+      "id": "iriscube-gadget",
+      "slug": "iriscube-gadget",
+      "name": "Iriscube gadget",
+      "details": "A collection of graphics, branded merchandise and videos I created over the years for Iriscube Reply. From T-shirts, hoodies and games to video content, the work brings the company’s identity and the team’s creative spirit to life. I explored ways to express that personality across physical objects and audiovisual storytelling, helping build a shared sense of belonging.",
+      "role": "Graphic Design, Merchandise Design",
+      "year": "2024 to present",
+      "industry": "IT Consulting | Branded Merchandise",
+      "cover": "/projects/iriscube-gadget/cover.webp",
+      "media": [
+        {
+          "type": "image",
+          "url": "/projects/iriscube-gadget/01.webp",
+          "width": 2319,
+          "height": 1305,
+          "alt": "Iriscube gadget"
+        },
+        {
+          "type": "image",
+          "url": "/projects/iriscube-gadget/02.webp",
+          "width": 2319,
+          "height": 1305,
+          "alt": "Iriscube gadget"
+        },
+        {
+          "type": "image",
+          "url": "/projects/iriscube-gadget/03.webp",
+          "width": 2319,
+          "height": 1305,
+          "alt": "Iriscube gadget"
+        },
+        {
+          "type": "image",
+          "url": "/projects/iriscube-gadget/04.webp",
+          "width": 2319,
+          "height": 1305,
+          "alt": "Iriscube gadget"
+        },
+        {
+          "type": "image",
+          "url": "/projects/iriscube-gadget/05.webp",
+          "width": 2319,
+          "height": 1305,
+          "alt": "Iriscube gadget"
+        },
+        {
+          "type": "image",
+          "url": "/projects/iriscube-gadget/06.webp",
+          "width": 2319,
+          "height": 1305,
+          "alt": "Iriscube gadget"
+        }
+      ],
+      "link": "",
+      "linkLabel": "",
+      "highlight": ""
+    }
+  ],
+  "cv": {
+    "url": "/Diego-Cogliati-Product-Designer-CV.pdf",
+    "label": "Download CV"
+  }
+}
